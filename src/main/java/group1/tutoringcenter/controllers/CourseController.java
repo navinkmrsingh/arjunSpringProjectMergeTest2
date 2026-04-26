@@ -1,3 +1,8 @@
+// Husna Syeda
+// UID: 393005210
+// Controller : CourseController
+// ISTE 240 - Group 1
+
 package group1.tutoringcenter.controllers;
 
 import group1.tutoringcenter.models.Course;
